@@ -56,7 +56,7 @@
 ---
 
 <div align="center">
-  
-[![Santiago's GitHub Stats](https://github-readme-stats.vercel.app/api?username=santiagoencodigo&show_icons=true&theme=github_dark&hide_border=true)](https://github.com/santiagoencodigo)
-    
+
+[![Santiago's GitHub Stats](./assets/stats.svg)](https://github.com/santiagoencodigo)
+
 </div>

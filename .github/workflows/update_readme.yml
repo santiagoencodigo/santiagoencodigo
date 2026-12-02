@@ -12,7 +12,24 @@ jobs:
       contents: write
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Calculate next 1.0.X version
+        id: version
+        run: |
+          LAST_VER=$(git log --grep="^1\.0\.[0-9]\+" -n 1 --pretty=format:"%s" | grep -oE "1\.0\.[0-9]+" | head -n 1)
+          if [ -z "$LAST_VER" ]; then
+            NEXT_NUM=6
+          else
+            CURR_NUM=${LAST_VER##*.}
+            NEXT_NUM=$((CURR_NUM + 1))
+          fi
+          NEXT_VER="1.0.${NEXT_NUM}"
+          echo "next_ver=${NEXT_VER}" >> "$GITHUB_OUTPUT"
+          echo "initial_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Update GitHub Activity
         uses: TheDanniCraft/activity-log@v1
@@ -20,5 +37,39 @@ jobs:
           GITHUB_USERNAME: "santiagoencodigo"
           GITHUB_TOKEN: ${{ secrets.GH_PAT }}
           EVENT_LIMIT: 5
-          COMMIT_MESSAGE: "⚡ Update README with recent commits"
+          COMMIT_MESSAGE: "${{ steps.version.outputs.next_ver }} - Update README activity and stats"
           IGNORE_EVENTS: '["CreateEvent", "IssuesEvent", "PullRequestEvent", "ReleaseEvent", "ForkEvent", "CommitCommentEvent", "IssueCommentEvent", "PullRequestReviewEvent", "PullRequestReviewCommentEvent", "RepositoryEvent", "WatchEvent", "StarEvent", "PublicEvent", "GollumEvent", "SponsorshipEvent"]'
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate GitHub Stats SVG
+        env:
+          GITHUB_USERNAME: "santiagoencodigo"
+          GITHUB_TOKEN: ${{ secrets.GH_PAT }}
+        run: python scripts/generate_stats.py
+
+      - name: Consolidate SVG into single 1.0.X commit
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git fetch origin main
+
+          # Sincronizar con el commit que pudo haber creado activity-log en remoto
+          git reset --soft origin/main
+
+          git add README.md assets/stats.svg
+          if ! git diff --staged --quiet; then
+            CURRENT_SHA=$(git rev-parse origin/main)
+            if [ "$CURRENT_SHA" != "${{ steps.version.outputs.initial_sha }}" ]; then
+              # activity-log ya creó el commit 1.0.X: integramos el SVG en ese mismo commit
+              git commit --amend --no-edit
+              git push --force-with-lease origin main
+            else
+              # activity-log no hizo cambios: creamos el commit 1.0.X con el SVG
+              git commit -m "${{ steps.version.outputs.next_ver }} - Update README activity and stats"
+              git push origin main
+            fi
+          fi
