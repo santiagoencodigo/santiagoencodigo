@@ -16,7 +16,7 @@
 
   <!-- Columna Izquierda -->
   <text x="25" y="75" class="label">Commits (último año):</text>
-  <text x="195" y="75" class="value">684</text>
+  <text x="195" y="75" class="value">681</text>
 
   <text x="25" y="102" class="label">Repositorios propios:</text>
   <text x="195" y="102" class="value">6</text>
@@ -41,5 +41,5 @@
         <text x="317" y="182" class="lang-text">JavaScript (9.5%)</text>
         
 
-  <text x="455" y="198" text-anchor="end" class="footer">Actualizado: 2026-12-06 UTC</text>
+  <text x="455" y="198" text-anchor="end" class="footer">Actualizado: 2026-12-07 UTC</text>
 </svg>
