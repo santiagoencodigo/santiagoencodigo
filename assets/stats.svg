@@ -16,7 +16,7 @@
 
   <!-- Columna Izquierda -->
   <text x="25" y="75" class="label">Commits (último año):</text>
-  <text x="195" y="75" class="value">687</text>
+  <text x="195" y="75" class="value">688</text>
 
   <text x="25" y="102" class="label">Repositorios propios:</text>
   <text x="195" y="102" class="value">6</text>
@@ -32,13 +32,13 @@
   <text x="25" y="150" class="section">Top Lenguajes</text>
   
         <circle cx="25" cy="178" r="5" fill="#e34c26" />
-        <text x="37" y="182" class="lang-text">HTML (78.9%)</text>
+        <text x="37" y="182" class="lang-text">HTML (76.7%)</text>
         
         <circle cx="165" cy="178" r="5" fill="#663399" />
-        <text x="177" y="182" class="lang-text">CSS (11.9%)</text>
+        <text x="177" y="182" class="lang-text">CSS (12.5%)</text>
         
         <circle cx="305" cy="178" r="5" fill="#f1e05a" />
-        <text x="317" y="182" class="lang-text">JavaScript (9.2%)</text>
+        <text x="317" y="182" class="lang-text">JavaScript (10.8%)</text>
         
 
   <text x="455" y="198" text-anchor="end" class="footer">Actualizado: 2026-12-08 UTC</text>
