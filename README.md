@@ -34,11 +34,11 @@
 ### Actividad reciente
 
 <!--START_SECTION:activity-->
-1. 📝 Committed to main in [santiagoencodigo/bitacora](https://github.com/santiagoencodigo/bitacora/commit/2f946cc3f42a1e57fce60d51db63b479c5ac87ba)
-2. 📝 Committed to main in [santiagoencodigo/analisis-y-desarrollo-de-software](https://github.com/santiagoencodigo/analisis-y-desarrollo-de-software/commit/5ed4acdb53d3fdf5ccc0a650fbc50ddbdd9bed0c)
-3. 📝 Committed to main in [santiagoencodigo/analisis-y-desarrollo-de-software](https://github.com/santiagoencodigo/analisis-y-desarrollo-de-software/commit/24e3231b4314f13ba88615d2d6487c3eab3f5474)
-4. 📝 Committed to main in [santiagoencodigo/bitacora](https://github.com/santiagoencodigo/bitacora/commit/3e9535c35b75b8ac757c93657d9ce5c264a5ea6b)
-5. 📝 Committed to main in [santiagoencodigo/bitacora](https://github.com/santiagoencodigo/bitacora/commit/8c5078ce7265bb48bc3faa83b69b84562f31f524)
+1. 📝 Committed to main in a private repository
+2. 📝 Committed to main in [santiagoencodigo/analisis-y-desarrollo-de-software](https://github.com/santiagoencodigo/analisis-y-desarrollo-de-software/commit/5c2c68cc77a35ef9166b2112e37b641253aee9eb)
+3. 📝 Committed to main in [santiagoencodigo/analisis-y-desarrollo-de-software](https://github.com/santiagoencodigo/analisis-y-desarrollo-de-software/commit/396ebba322af0374ac3ce22dbe642199f49a8bac)
+4. 📝 Committed to main in [santiagoencodigo/bitacora](https://github.com/santiagoencodigo/bitacora/commit/2f946cc3f42a1e57fce60d51db63b479c5ac87ba)
+5. 📝 Committed to main in [santiagoencodigo/analisis-y-desarrollo-de-software](https://github.com/santiagoencodigo/analisis-y-desarrollo-de-software/commit/5ed4acdb53d3fdf5ccc0a650fbc50ddbdd9bed0c)
 <!--END_SECTION:activity-->
 
 ---
