@@ -47,6 +47,6 @@
 
 <div align="center">
 
-[![Santiago's GitHub Stats](./assets/stats.svg)](https://github.com/santiagoencodigo)
+[![Santiago's GitHub Stats](https://raw.githubusercontent.com/santiagoencodigo/santiagoencodigo/main/assets/stats.svg)](https://github.com/santiagoencodigo)
 
 </div>
