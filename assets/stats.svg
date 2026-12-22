@@ -1,4 +1,4 @@
-<svg width="480" height="210" viewBox="0 0 480 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="480" height="298" viewBox="0 0 480 298" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
     .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1px; rx: 10px; }
     .title { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #58a6ff; }
@@ -6,40 +6,71 @@
     .value { font: 700 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f0f6fc; }
     .section { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8b949e; text-transform: uppercase; letter-spacing: 0.5px; }
     .lang-text { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9d1d9; }
+    .lang-pct { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8b949e; }
     .footer { font: 400 10px 'Segoe UI', Ubuntu, Sans-Serif; fill: #484f58; }
   </style>
 
-  <rect x="0.5" y="0.5" width="479" height="209" class="bg" />
+  <rect x="0.5" y="0.5" width="479" height="297" class="bg" />
 
   <text x="25" y="34" class="title">santiagoencodigo · GitHub Stats</text>
   <line x1="25" y1="48" x2="455" y2="48" stroke="#21262d" stroke-width="1" />
 
   <!-- Columna Izquierda -->
   <text x="25" y="75" class="label">Commits (último año):</text>
-  <text x="195" y="75" class="value">688</text>
+  <text x="195" y="75" class="value">690</text>
 
-  <text x="25" y="102" class="label">Repositorios propios:</text>
-  <text x="195" y="102" class="value">5</text>
+  <text x="25" y="102" class="label">Repositorios (propios/colab):</text>
+  <text x="195" y="102" class="value">12</text>
 
   <!-- Columna Derecha -->
   <text x="255" y="75" class="label">Stars recibidas:</text>
-  <text x="415" y="75" class="value">2</text>
+  <text x="435" y="75" class="value">5</text>
 
   <text x="255" y="102" class="label">Pull Requests:</text>
-  <text x="415" y="102" class="value">1</text>
+  <text x="435" y="102" class="value">1</text>
 
   <line x1="25" y1="125" x2="455" y2="125" stroke="#21262d" stroke-width="1" />
-  <text x="25" y="150" class="section">Top Lenguajes</text>
+  <text x="25" y="148" class="section">Lenguajes (7)</text>
+
+  <!-- Barra proporcional -->
+  <clipPath id="bar-clip">
+    <rect x="25" y="162" width="430" height="8" rx="4" />
+  </clipPath>
+  <g clip-path="url(#bar-clip)">
+    <rect x="25" y="162" width="430" height="8" fill="#21262d" />
+    <rect x="25.00" y="162" width="260.51" height="8" fill="#e34c26" /><rect x="285.51" y="162" width="57.67" height="8" fill="#f1e05a" /><rect x="343.19" y="162" width="54.94" height="8" fill="#663399" /><rect x="398.13" y="162" width="42.28" height="8" fill="#3572A5" /><rect x="440.41" y="162" width="8.60" height="8" fill="#4F5D95" /><rect x="449.01" y="162" width="5.88" height="8" fill="#f7523f" /><rect x="454.89" y="162" width="0.11" height="8" fill="#878787" />
+  </g>
+
+  <!-- Grilla de todos los lenguajes -->
   
-        <circle cx="25" cy="178" r="5" fill="#e34c26" />
-        <text x="37" y="182" class="lang-text">HTML (75.8%)</text>
+        <circle cx="30" cy="190" r="4.5" fill="#e34c26" />
+        <text x="40" y="194" class="lang-text">HTML</text>
+        <text x="230" y="194" text-anchor="end" class="lang-pct">60.6%</text>
         
-        <circle cx="165" cy="178" r="5" fill="#663399" />
-        <text x="177" y="182" class="lang-text">CSS (13.1%)</text>
+        <circle cx="255" cy="190" r="4.5" fill="#f1e05a" />
+        <text x="265" y="194" class="lang-text">JavaScript</text>
+        <text x="455" y="194" text-anchor="end" class="lang-pct">13.4%</text>
         
-        <circle cx="305" cy="178" r="5" fill="#f1e05a" />
-        <text x="317" y="182" class="lang-text">JavaScript (11.1%)</text>
+        <circle cx="30" cy="214" r="4.5" fill="#663399" />
+        <text x="40" y="218" class="lang-text">CSS</text>
+        <text x="230" y="218" text-anchor="end" class="lang-pct">12.8%</text>
+        
+        <circle cx="255" cy="214" r="4.5" fill="#3572A5" />
+        <text x="265" y="218" class="lang-text">Python</text>
+        <text x="455" y="218" text-anchor="end" class="lang-pct">9.8%</text>
+        
+        <circle cx="30" cy="238" r="4.5" fill="#4F5D95" />
+        <text x="40" y="242" class="lang-text">PHP</text>
+        <text x="230" y="242" text-anchor="end" class="lang-pct">2.0%</text>
+        
+        <circle cx="255" cy="238" r="4.5" fill="#f7523f" />
+        <text x="265" y="242" class="lang-text">Blade</text>
+        <text x="455" y="242" text-anchor="end" class="lang-pct">1.4%</text>
+        
+        <circle cx="30" cy="262" r="4.5" fill="#878787" />
+        <text x="40" y="266" class="lang-text">Hack</text>
+        <text x="230" y="266" text-anchor="end" class="lang-pct"><0.1%</text>
         
 
-  <text x="455" y="198" text-anchor="end" class="footer">Actualizado: 2026-12-21 UTC</text>
+  <text x="455" y="286" text-anchor="end" class="footer">Actualizado: 2026-12-22 UTC</text>
 </svg>
