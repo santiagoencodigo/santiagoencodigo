@@ -1,23 +1,23 @@
-<svg width="480" height="298" viewBox="0 0 480 298" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="298" viewBox="0 0 480 298" fill="none">
   <style>
-    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1px; rx: 10px; }
+    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1px; }
     .title { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #58a6ff; }
     .label { font: 400 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9d1d9; }
     .value { font: 700 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f0f6fc; }
-    .section { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8b949e; text-transform: uppercase; letter-spacing: 0.5px; }
+    .section { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8b949e; letter-spacing: 0.5px; }
     .lang-text { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9d1d9; }
     .lang-pct { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8b949e; }
     .footer { font: 400 10px 'Segoe UI', Ubuntu, Sans-Serif; fill: #484f58; }
   </style>
 
-  <rect x="0.5" y="0.5" width="479" height="297" class="bg" />
+  <rect x="0.5" y="0.5" width="479" height="297" rx="10" class="bg" />
 
   <text x="25" y="34" class="title">santiagoencodigo · GitHub Stats</text>
   <line x1="25" y1="48" x2="455" y2="48" stroke="#21262d" stroke-width="1" />
 
   <!-- Columna Izquierda -->
   <text x="25" y="75" class="label">Commits (último año):</text>
-  <text x="195" y="75" class="value">692</text>
+  <text x="195" y="75" class="value">694</text>
 
   <text x="25" y="102" class="label">Repositorios (propios/colab):</text>
   <text x="195" y="102" class="value">12</text>
@@ -30,7 +30,7 @@
   <text x="435" y="102" class="value">1</text>
 
   <line x1="25" y1="125" x2="455" y2="125" stroke="#21262d" stroke-width="1" />
-  <text x="25" y="148" class="section">Lenguajes (7)</text>
+  <text x="25" y="148" class="section">LENGUAJES (7)</text>
 
   <!-- Barra proporcional -->
   <clipPath id="bar-clip">
@@ -69,7 +69,7 @@
         
         <circle cx="30" cy="262" r="4.5" fill="#878787" />
         <text x="40" y="266" class="lang-text">Hack</text>
-        <text x="230" y="266" text-anchor="end" class="lang-pct"><0.1%</text>
+        <text x="230" y="266" text-anchor="end" class="lang-pct">&lt;0.1%</text>
         
 
   <text x="455" y="286" text-anchor="end" class="footer">Actualizado: 2026-12-22 UTC</text>
