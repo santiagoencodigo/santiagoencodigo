@@ -38,7 +38,7 @@
   </clipPath>
   <g clip-path="url(#bar-clip)">
     <rect x="25" y="162" width="430" height="8" fill="#21262d" />
-    <rect x="25.00" y="162" width="260.51" height="8" fill="#e34c26" /><rect x="285.51" y="162" width="57.67" height="8" fill="#f1e05a" /><rect x="343.19" y="162" width="54.94" height="8" fill="#663399" /><rect x="398.13" y="162" width="42.28" height="8" fill="#3572A5" /><rect x="440.41" y="162" width="8.60" height="8" fill="#4F5D95" /><rect x="449.01" y="162" width="5.88" height="8" fill="#f7523f" /><rect x="454.89" y="162" width="0.11" height="8" fill="#878787" />
+    <rect x="25.00" y="162" width="260.44" height="8" fill="#e34c26" /><rect x="285.44" y="162" width="57.66" height="8" fill="#f1e05a" /><rect x="343.10" y="162" width="54.93" height="8" fill="#663399" /><rect x="398.02" y="162" width="42.39" height="8" fill="#3572A5" /><rect x="440.41" y="162" width="8.60" height="8" fill="#4F5D95" /><rect x="449.01" y="162" width="5.88" height="8" fill="#f7523f" /><rect x="454.89" y="162" width="0.11" height="8" fill="#878787" />
   </g>
 
   <!-- Grilla de todos los lenguajes -->
@@ -57,7 +57,7 @@
         
         <circle cx="255" cy="214" r="4.5" fill="#3572A5" />
         <text x="265" y="218" class="lang-text">Python</text>
-        <text x="455" y="218" text-anchor="end" class="lang-pct">9.8%</text>
+        <text x="455" y="218" text-anchor="end" class="lang-pct">9.9%</text>
         
         <circle cx="30" cy="238" r="4.5" fill="#4F5D95" />
         <text x="40" y="242" class="lang-text">PHP</text>
