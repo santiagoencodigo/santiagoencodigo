@@ -50,6 +50,9 @@ def get_stats():
     }}
     """
     res = github_request("https://api.github.com/graphql", query=graphql_query)
+    if "errors" in res:
+        raise RuntimeError(f"GraphQL error: {res['errors']}")
+
     user = res["data"]["user"]
 
     repos = user["repositories"]["nodes"]
@@ -125,7 +128,8 @@ def render_svg(stats):
         display_name = name if len(name) <= 15 else name[:14] + "…"
         safe_name = html.escape(display_name)
         safe_color = html.escape(color)
-        pct_str = f"{pct:.1f}%" if pct >= 0.1 else "<0.1%"
+        # Importante: escapar "<" como "&lt;" para no romper el XML del SVG
+        pct_str = f"{pct:.1f}%" if pct >= 0.1 else "&lt;0.1%"
 
         langs_grid_svg += f"""
         <circle cx="{x + 5}" cy="{y - 4}" r="4.5" fill="{safe_color}" />
@@ -138,19 +142,19 @@ def render_svg(stats):
     svg_height = max(225, grid_bottom + 32)
     updated_at = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
-    return f"""<svg width="480" height="{svg_height}" viewBox="0 0 480 {svg_height}" fill="none" xmlns="http://www.w3.org/2000/svg">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="480" height="{svg_height}" viewBox="0 0 480 {svg_height}" fill="none">
   <style>
-    .bg {{ fill: #0d1117; stroke: #30363d; stroke-width: 1px; rx: 10px; }}
+    .bg {{ fill: #0d1117; stroke: #30363d; stroke-width: 1px; }}
     .title {{ font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #58a6ff; }}
     .label {{ font: 400 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9d1d9; }}
     .value {{ font: 700 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f0f6fc; }}
-    .section {{ font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8b949e; text-transform: uppercase; letter-spacing: 0.5px; }}
+    .section {{ font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8b949e; letter-spacing: 0.5px; }}
     .lang-text {{ font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9d1d9; }}
     .lang-pct {{ font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8b949e; }}
     .footer {{ font: 400 10px 'Segoe UI', Ubuntu, Sans-Serif; fill: #484f58; }}
   </style>
 
-  <rect x="0.5" y="0.5" width="479" height="{svg_height - 1}" class="bg" />
+  <rect x="0.5" y="0.5" width="479" height="{svg_height - 1}" rx="10" class="bg" />
 
   <text x="25" y="34" class="title">{safe_username} · GitHub Stats</text>
   <line x1="25" y1="48" x2="455" y2="48" stroke="#21262d" stroke-width="1" />
@@ -170,7 +174,7 @@ def render_svg(stats):
   <text x="435" y="102" class="value">{stats['prs']}</text>
 
   <line x1="25" y1="125" x2="455" y2="125" stroke="#21262d" stroke-width="1" />
-  <text x="25" y="148" class="section">Lenguajes ({len(langs)})</text>
+  <text x="25" y="148" class="section">LENGUAJES ({len(langs)})</text>
 
   <!-- Barra proporcional -->
   <clipPath id="bar-clip">
@@ -195,4 +199,6 @@ if __name__ == "__main__":
     svg_content = render_svg(data)
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
         f.write(svg_content)
-    print(f"SVG generado exitosamente en {OUTPUT_PATH} con {len(data['langs'])} lenguajes.")
+    print(
+        f"SVG generado exitosamente en {OUTPUT_PATH} con {len(data['langs'])} lenguajes."
+    )

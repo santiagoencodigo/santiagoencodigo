@@ -57,19 +57,22 @@ jobs:
           git config --local user.name "github-actions[bot]"
           git fetch origin main
 
-          # Sincronizar con el commit que pudo haber creado activity-log en remoto
+          # Posicionarse en el último commit remoto (que ya trae la actividad de activity-log)
           git reset --soft origin/main
 
-          git add README.md assets/stats.svg
+          # Asegurar que el README sea el del remoto (con actividad), NO el local viejo
+          git checkout origin/main -- README.md
+
+          # Solo agregar el SVG recién generado
+          git add assets/stats.svg
+
           if ! git diff --staged --quiet; then
             CURRENT_SHA=$(git rev-parse origin/main)
             if [ "$CURRENT_SHA" != "${{ steps.version.outputs.initial_sha }}" ]; then
-              # activity-log ya creó el commit 1.0.X: integramos el SVG en ese mismo commit
               git commit --amend --no-edit
               git push --force-with-lease origin main
             else
-              # activity-log no hizo cambios: creamos el commit 1.0.X con el SVG
-              git commit -m "${{ steps.version.outputs.next_ver }} - Update README activity and stats"
+              git commit -m "${{ steps.version.outputs.next_ver }} - Update stats"
               git push origin main
             fi
           fi
