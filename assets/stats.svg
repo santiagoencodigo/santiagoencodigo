@@ -17,7 +17,7 @@
 
   <!-- Columna Izquierda -->
   <text x="25" y="75" class="label">Commits (último año):</text>
-  <text x="195" y="75" class="value">705</text>
+  <text x="195" y="75" class="value">707</text>
 
   <text x="25" y="102" class="label">Repositorios (propios/colab):</text>
   <text x="195" y="102" class="value">12</text>
@@ -38,18 +38,18 @@
   </clipPath>
   <g clip-path="url(#bar-clip)">
     <rect x="25" y="162" width="430" height="8" fill="#21262d" />
-    <rect x="25.00" y="162" width="260.68" height="8" fill="#e34c26" /><rect x="285.68" y="162" width="58.57" height="8" fill="#f1e05a" /><rect x="344.25" y="162" width="53.98" height="8" fill="#663399" /><rect x="398.23" y="162" width="42.24" height="8" fill="#3572A5" /><rect x="440.47" y="162" width="8.57" height="8" fill="#4F5D95" /><rect x="449.03" y="162" width="5.86" height="8" fill="#f7523f" /><rect x="454.89" y="162" width="0.11" height="8" fill="#878787" />
+    <rect x="25.00" y="162" width="260.29" height="8" fill="#e34c26" /><rect x="285.29" y="162" width="58.86" height="8" fill="#f1e05a" /><rect x="344.15" y="162" width="54.25" height="8" fill="#663399" /><rect x="398.40" y="162" width="42.11" height="8" fill="#3572A5" /><rect x="440.51" y="162" width="8.54" height="8" fill="#4F5D95" /><rect x="449.05" y="162" width="5.84" height="8" fill="#f7523f" /><rect x="454.90" y="162" width="0.10" height="8" fill="#878787" />
   </g>
 
   <!-- Grilla de todos los lenguajes -->
   
         <circle cx="30" cy="190" r="4.5" fill="#e34c26" />
         <text x="40" y="194" class="lang-text">HTML</text>
-        <text x="230" y="194" text-anchor="end" class="lang-pct">60.6%</text>
+        <text x="230" y="194" text-anchor="end" class="lang-pct">60.5%</text>
         
         <circle cx="255" cy="190" r="4.5" fill="#f1e05a" />
         <text x="265" y="194" class="lang-text">JavaScript</text>
-        <text x="455" y="194" text-anchor="end" class="lang-pct">13.6%</text>
+        <text x="455" y="194" text-anchor="end" class="lang-pct">13.7%</text>
         
         <circle cx="30" cy="214" r="4.5" fill="#663399" />
         <text x="40" y="218" class="lang-text">CSS</text>
