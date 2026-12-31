@@ -17,7 +17,7 @@
 
   <!-- Columna Izquierda -->
   <text x="25" y="75" class="label">Commits (último año):</text>
-  <text x="195" y="75" class="value">712</text>
+  <text x="195" y="75" class="value">715</text>
 
   <text x="25" y="102" class="label">Repositorios (propios/colab):</text>
   <text x="195" y="102" class="value">12</text>
@@ -38,7 +38,7 @@
   </clipPath>
   <g clip-path="url(#bar-clip)">
     <rect x="25" y="162" width="430" height="8" fill="#21262d" />
-    <rect x="25.00" y="162" width="252.66" height="8" fill="#e34c26" /><rect x="277.66" y="162" width="65.94" height="8" fill="#f1e05a" /><rect x="343.60" y="162" width="56.67" height="8" fill="#663399" /><rect x="400.26" y="162" width="40.81" height="8" fill="#3572A5" /><rect x="441.07" y="162" width="8.21" height="8" fill="#4F5D95" /><rect x="449.28" y="162" width="5.62" height="8" fill="#f7523f" /><rect x="454.90" y="162" width="0.10" height="8" fill="#878787" />
+    <rect x="25.00" y="162" width="252.88" height="8" fill="#e34c26" /><rect x="277.88" y="162" width="65.85" height="8" fill="#f1e05a" /><rect x="343.74" y="162" width="56.59" height="8" fill="#663399" /><rect x="400.33" y="162" width="40.76" height="8" fill="#3572A5" /><rect x="441.09" y="162" width="8.20" height="8" fill="#4F5D95" /><rect x="449.29" y="162" width="5.61" height="8" fill="#f7523f" /><rect x="454.90" y="162" width="0.10" height="8" fill="#878787" />
   </g>
 
   <!-- Grilla de todos los lenguajes -->
